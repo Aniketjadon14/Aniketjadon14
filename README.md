@@ -8,6 +8,23 @@ I build production Gen AI systems and ship them with the client in the room. Ove
 
 ---
 
+## Current project: OneRX, a multi-agent clinical AI system
+
+**[onerx.ai](https://www.onerx.ai/)** is a medical AI platform that summarizes published clinical evidence for doctors and returns cited answers in seconds. I architect and build it at OriginBluy (Aug 2025 – present).
+
+A clinician asks a question, and a set of cooperating agents retrieves the evidence, checks it and returns an answer with its sources.
+
+- **Four LangGraph agentic pipelines**: Medical Specialty, Patient History, Document Extraction and Voice Prescription, each a stateful graph
+- **Agent-to-agent communication**: agents exchange tasks and context over the A2A protocol, secured with mTLS
+- **Tools through MCP**: Claude calls Model Context Protocol tools for real-time web search inside the answer pipelines
+- **Evidence retrieval**: Pinecone hybrid RAG (BM25 + semantic) combined with PubMed, ESMO guidelines and WHO sources, streamed back as Vancouver-formatted citations over SSE
+- **Observability**: every agent step, state transition and human-in-the-loop checkpoint is traced in Langfuse, with token usage and per-step latency
+- **Security**: PHI field-level encryption, multi-tenant JWT middleware, 3-tier RBAC and a two-layer prompt-injection defense
+
+**In use** (as reported on onerx.ai): 50,000+ queries answered, 3,000+ clinicians, 8 countries, and 93% clinical decision impact in a peer-reviewed study with oncologists.
+
+**Stack:** Python, FastAPI, LangGraph, MCP, A2A, Langfuse, Claude Sonnet / Haiku, Azure OpenAI GPT-4o, Pinecone, Redis, PostgreSQL, Docker, GitHub Actions
+
 ## What I work on
 
 - **Multi-agent systems**: stateful LangGraph pipelines, tool calling, MCP, agent-to-agent (A2A) communication, human-in-the-loop
@@ -16,11 +33,8 @@ I build production Gen AI systems and ship them with the client in the room. Ove
 - **NLP-to-SQL**: natural-language analytics over multi-tenant enterprise data with role-based access
 - **LLM security and observability**: PHI encryption, RBAC, prompt-injection defense, end-to-end tracing with Langfuse
 
-## Currently
+## Also at OriginBluy
 
-**Gen AI & Agentic AI Developer at OriginBluy** (Aug 2025 – present)
-
-- **OneRX** ([onerx.ai](https://onerx.ai)): a medical AI clinical decision support platform. I architected four LangGraph agentic pipelines (Medical Specialty, Patient History, Document Extraction, Voice Prescription) that return cited, traceable answers over SSE streaming.
 - **OneOrg.ai**: a multi-tenant enterprise Gen AI platform that turns natural-language questions into optimized SQL, with hierarchical RBAC and 60%+ lower SQL execution latency through async processing and caching.
 
 ## Earlier work
