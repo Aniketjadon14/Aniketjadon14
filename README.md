@@ -47,11 +47,11 @@ A clinician asks a question, and a set of cooperating agents retrieves the evide
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [Agentic-patient-analyzer](https://github.com/Aniketjadon14/Agentic-patient-analyzer) | LangGraph agent that answers questions about patient data: understands the schema, writes SQL, validates and corrects it, runs the query and summarizes the result | Python, LangGraph, OpenAI, PostgreSQL, Streamlit |
+| [Agentic-patient-analyzer](https://github.com/Aniketjadon14/Agentic-patient-analyzer) | LangGraph agent that answers questions about patient data: reads the schema, writes SQL, corrects the query when the database rejects it, and summarizes the result | Python, LangGraph, OpenAI, PostgreSQL |
 | [rag-chatbot](https://github.com/Aniketjadon14/rag-chatbot) | Retrieval-augmented chatbot with a FastAPI backend and Streamlit front end | Python, FastAPI, ChromaDB, Sentence-Transformers |
-| [AI-Agent-Based-Chatbot](https://github.com/Aniketjadon14/AI-Agent-Based-Chatbot) | Agent-based chatbot with custom tools over a vector store | Python, LlamaIndex, LangChain, ChromaDB, Streamlit |
+| [AI-Agent-Based-Chatbot](https://github.com/Aniketjadon14/AI-Agent-Based-Chatbot) | Local ReAct agent that answers questions over your PDF documents, with a retriever tool and a calculator tool | Python, LangChain, Ollama, ChromaDB, Streamlit |
 | [nest_API](https://github.com/Aniketjadon14/nest_API) | REST API built with NestJS | TypeScript, NestJS |
-| [myntra](https://github.com/Aniketjadon14/myntra) | E-commerce web app inspired by Myntra, deployed on AWS Elastic Beanstalk | Python, Django, HTML |
+| [myntra](https://github.com/Aniketjadon14/myntra) | E-commerce web app inspired by Myntra with a cart and Stripe Checkout, deployed on AWS Elastic Beanstalk | Python, Django, Stripe, HTML |
 
 ## Tech stack
 
